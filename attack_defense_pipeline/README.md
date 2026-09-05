@@ -24,7 +24,6 @@ This matches the notebook flow in `Defense for FGSM` (Original → FGSM → Defe
 |------|-------------|
 | `attack_defense_pipeline.png` | Clean academic pipeline diagram (recommended for slides/papers) |
 | `attack_defense_pipeline.pdf` | Vector PDF version of the same diagram |
-| `attack_defense_pipeline_illustration.png` | Alternate illustrated version |
 | `generate_pipeline_figure.py` | Script to regenerate the PNG/PDF diagrams |
 
 ## Regenerate the figure
