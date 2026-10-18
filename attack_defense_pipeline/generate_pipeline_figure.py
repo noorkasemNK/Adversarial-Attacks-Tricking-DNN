@@ -124,11 +124,11 @@ def main():
         ("Defended", "JPEG / AutoEncoder", "#DCFCE7", "#166534"),
         ("Grad-CAM", "on defended image", "#CCFBF1", "#115E59"),
     ]
-    panel_w, panel_h = 3.15, 1.85
+    panel_w, panel_h = 3.15, 1.95
     gap = 0.28
     total_panels_w = 4 * panel_w + 3 * gap
     start_x = eval_x + (eval_w - total_panels_w) / 2
-    panel_y = eval_y + 0.22
+    panel_y = eval_y + 0.18
 
     for i, (label, sub, face, edge) in enumerate(panels):
         px = start_x + i * (panel_w + gap)
@@ -139,11 +139,6 @@ def main():
                         xytext=(px + panel_w + 0.02, panel_y + panel_h / 2),
                         arrowprops=dict(arrowstyle="-|>", color="#64748B",
                                         lw=1.4, mutation_scale=10))
-
-    # Panel order caption
-    ax.text(eval_x + eval_w / 2, eval_y + 0.08,
-            "Original  |  Adversarial  |  Defended  |  Grad-CAM",
-            ha="center", va="bottom", fontsize=8.5, fontstyle="italic", color="#475569")
 
     # --- Bottom notes ---
     ax.add_patch(FancyBboxPatch(
