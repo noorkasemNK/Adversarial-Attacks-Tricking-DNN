@@ -1,0 +1,100 @@
+attack:
+  can_validate: false
+  config: {batch_size: 100, decay: null, eps: 0.3, eps_step: 0.05, max_iter: 5, norm: inf,
+    num_random_init: 40, random_eps: false, targeted: false, verbose: true}
+  name: ProjectedGradientDescent
+classifier:
+  config:
+    layers: [64, 32]
+    model_fit: {batch_size: 32, epochs: 80, shuffle: true, verbose: 0}
+  name: Neural Network
+experiment:
+  attrs: {0: dur, 1: proto_tcp, 2: proto_udp, 3: proto_other, 4: service_none, 5: service_http,
+    6: service_dns, 7: service_other, 8: state_FIN, 9: state_INT, 10: state_other,
+    11: sbytes, 12: dbytes, 13: rate, 14: sloss, 15: dloss, 16: sjit, 17: djit, 18: swin,
+    19: stcpb, 20: dtcpb, 21: dwin, 22: smean, 23: dmean, 24: trans_depth, 25: ct_srv_src,
+    26: ct_dst_ltm, 27: ct_src_dport_ltm, 28: ct_dst_sport_ltm, 29: ct_dst_src_ltm,
+    30: ct_src_ltm, 31: ct_srv_dst, 32: label}
+  attrs_ranges:
+    ct_dst_ltm: [1, 50]
+    ct_dst_sport_ltm: [1, 46]
+    ct_dst_src_ltm: [1, 63]
+    ct_src_dport_ltm: [1, 50]
+    ct_src_ltm: [1, 50]
+    ct_srv_dst: [1, 62]
+    ct_srv_src: [1, 63]
+    dbytes: [0, 7085342]
+    djit: [0, 199573]
+    dloss: [0, 2627]
+    dmean: [0, 1458]
+    dtcpb: [0, 4294383134]
+    dur: [0, 60]
+    dwin: [0, 255]
+    proto_other: [0, 1]
+    proto_tcp: [0, 1]
+    proto_udp: [0, 1]
+    rate: [0, 1000001]
+    sbytes: [46, 10508068]
+    service_dns: [0, 1]
+    service_http: [0, 1]
+    service_none: [0, 1]
+    service_other: [0, 1]
+    sjit: [0, 1460481]
+    sloss: [0, 3993]
+    smean: [28, 1499]
+    state_FIN: [0, 1]
+    state_INT: [0, 1]
+    state_other: [0, 1]
+    stcpb: [0, 4294729542]
+    swin: [0, 255]
+    trans_depth: [0, 2]
+  capture_utc: 1761594851011208000
+  class_distribution: {0: 5000, 1: 5000}
+  config: config/test_config.yaml
+  dataset: data/unsw_nb15.csv
+  description: Simple test experiment
+  duration_sec: 156.7
+  end: 1761594850008672000
+  k_folds: 5
+  n_attributes: 33
+  n_classes: 2
+  n_records: 10000
+  name: TestRun
+  start: 1761594693263764000
+  system:
+    cpu_current_frequency: 3504
+    cpu_max_frequency: 3504
+    cpu_min_frequency: 600
+    cpu_physical_cores: 8
+    cpu_total_cores: 8
+    cpu_total_usage: 53.1
+    cpu_usage_per_core: [12.0, 6.1, 5.0, 8.1, 94.3, 88.5, 80.7, 71.3]
+    machine: arm64
+    processor: arm
+    python_runtime: 3.11.4 (v3.11.4:d2340ef257, Jun  6 2023, 19:15:51) [Clang 13.0.0
+      (clang-1300.0.29.30)]
+    release: 22.5.0
+    system: Darwin
+    version: 'Darwin Kernel Version 22.5.0: Mon Apr 24 20:52:43 PDT 2023; root:xnu-8796.121.2~5/RELEASE_ARM64_T8112'
+    virtual_mem_available: 1.29GB
+    virtual_mem_percentage: 83.9
+    virtual_mem_total_size: 8.00GB
+    virtual_mem_used: 2.92GB
+folds:
+  accuracy: [0.9155, 0.9175, 0.909, 0.925, 0.914]
+  dur: [20003982000, 18020501000, 18109615000, 18036621000, 17939352000]
+  f_score: [0.913995, 0.91508, 0.903191, 0.92515, 0.914513]
+  n_evasions: [1831, 1835, 1818, 1850, 1828]
+  n_records: [2000, 2000, 2000, 2000, 2000]
+  n_valid: [2000, 2000, 2000, 2000, 2000]
+  n_valid_evades: [1831, 1835, 1818, 1850, 1828]
+  precision: [0.928645, 0.924116, 0.945434, 0.93921, 0.929293]
+  recall: [0.8998, 0.906218, 0.864562, 0.911504, 0.900196]
+invalid_rows: []
+validation:
+  dependencies: {}
+  enabled: false
+  immutable: []
+  n_constraints: 0
+  predicates: {}
+  reset_strategy: 2

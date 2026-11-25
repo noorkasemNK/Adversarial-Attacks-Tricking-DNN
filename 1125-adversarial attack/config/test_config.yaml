@@ -1,0 +1,21 @@
+name: TestRun
+dataset: data/unsw_nb15.csv
+desc: Simple test experiment
+
+cls: dnn
+attack: pgd
+
+dnn:
+  layers: [ 64, 32 ]
+
+pgd:
+  norm: "inf"
+  eps: 0.3
+  eps_step: 0.05
+  max_iter: 5
+  batch_size: 100
+
+constraints:
+  immutable: []
+
+
